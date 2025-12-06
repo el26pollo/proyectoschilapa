@@ -1,0 +1,206 @@
+body {
+    background: linear-gradient(#02111a, #043042);
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    overflow: hidden;
+    margin: 0;
+    font-family: sans-serif;
+}
+
+/* ❄ NIEVE */
+.nieve {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    background-image: radial-gradient(white 1px, transparent 1px);
+    background-size: 10px 10px;
+    animation: caerNieve 10s linear infinite;
+}
+
+@keyframes caerNieve {
+    from {
+        transform: translateY(-100px);
+    }
+
+    to {
+        transform: translateY(100vh);
+    }
+}
+
+/* 🎉 Texto superior */
+.feliz-navidad-top {
+    font-size: 40px;
+    color: #ffd700;
+    font-weight: bold;
+    text-shadow: 0 0 10px #ffea00, 0 0 20px #ffea00;
+    margin-top: 30px;
+    animation: brilloTexto 2s infinite alternate;
+}
+
+@keyframes brilloTexto {
+    0% {
+        opacity: .8;
+        transform: scale(1);
+    }
+
+    100% {
+        opacity: 1;
+        transform: scale(1.1);
+    }
+}
+
+/* 🎄 Árbol */
+.arbol-bonito {
+    position: relative;
+    text-align: center;
+    margin-top: 10px;
+}
+
+/* ⭐ Estrella */
+.estrella {
+    font-size: 50px;
+    color: gold;
+    animation: brillo 1.5s infinite alternate;
+}
+
+@keyframes brillo {
+    0% {
+        opacity: .5;
+        transform: scale(1);
+    }
+
+    100% {
+        opacity: 1;
+        transform: scale(1.3) rotate(5deg);
+    }
+}
+
+/* 🎁 Texto en medio del árbol */
+.texto-centro {
+    position: absolute;
+    top: 110px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: #fff;
+    font-size: 28px;
+    font-weight: bold;
+    text-shadow: 0 0 10px #fff, 0 0 20px #0f8;
+    animation: brilloTexto 2s infinite alternate;
+}
+
+/* 🎄 Capas del pino */
+.capa {
+    width: 0;
+    height: 0;
+    border-left: 130px solid transparent;
+    border-right: 130px solid transparent;
+    border-bottom: 90px solid #0f8f4f;
+    margin: -20px auto;
+    filter: drop-shadow(0 0 10px #0a5);
+    border-radius: 8px;
+}
+
+.capa2 {
+    transform: scale(1.25);
+    border-bottom-color: #0d7f44;
+}
+
+.capa3 {
+    transform: scale(1.5);
+    border-bottom-color: #0a6f3a;
+}
+
+/* 💡 Luces */
+.luces {
+    position: absolute;
+    top: 70px;
+    left: 50%;
+    width: 200px;
+    transform: translateX(-50%);
+}
+
+.luces span {
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    background: red;
+    border-radius: 50%;
+    animation: parpadeo 1s infinite alternate;
+}
+
+.luces span:nth-child(1) {
+    left: 20px;
+    top: 10px;
+    animation-delay: .1s;
+}
+
+.luces span:nth-child(2) {
+    left: 120px;
+    top: 25px;
+    animation-delay: .2s;
+}
+
+.luces span:nth-child(3) {
+    left: 60px;
+    top: 40px;
+    animation-delay: .3s;
+}
+
+.luces span:nth-child(4) {
+    left: 150px;
+    top: 55px;
+    animation-delay: .4s;
+}
+
+.luces span:nth-child(5) {
+    left: 30px;
+    top: 70px;
+    animation-delay: .5s;
+}
+
+.luces span:nth-child(6) {
+    left: 100px;
+    top: 85px;
+    animation-delay: .6s;
+}
+
+.luces span:nth-child(7) {
+    left: 10px;
+    top: 100px;
+    animation-delay: .7s;
+}
+
+.luces span:nth-child(8) {
+    left: 140px;
+    top: 120px;
+    animation-delay: .8s;
+}
+
+@keyframes parpadeo {
+    0% {
+        opacity: .4;
+        transform: scale(1);
+    }
+
+    100% {
+        opacity: 1;
+        transform: scale(1.4);
+        background: yellow;
+    }
+}
+
+/* 🪵 Tronco */
+.tronco {
+    width: 60px;
+    height: 80px;
+    background: #6b3f23;
+    margin: 0 auto;
+    border-radius: 8px;
+    filter: drop-shadow(0 0 5px #000);
+}
